@@ -1,0 +1,10 @@
+services:
+  tutor:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
